@@ -3,7 +3,7 @@
 
 package:
   name: r-ldlinkr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b25380a0897aebe0004ed933e1936c4bc2dcd4fb769417134ac31acdbd373229
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
